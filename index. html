@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رسالة خاصة</title>
+
+<style>
+body{
+    background: linear-gradient(to right,#ff9a9e,#fad0c4);
+    font-family: Arial, sans-serif;
+    text-align:center;
+    padding:50px;
+    color:white;
+}
+
+.card{
+    background: rgba(255,255,255,0.15);
+    padding:30px;
+    border-radius:20px;
+    max-width:700px;
+    margin:auto;
+    backdrop-filter: blur(10px);
+}
+
+h1{
+    font-size:40px;
+}
+
+p{
+    font-size:22px;
+    line-height:1.8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>❤️ To My Favorite Person ❤️</h1>
+
+    <p>
+        مهما كانت المسافات أو الظروف،
+        وجودك في حياتي بيخلي الأيام أجمل.
+        شكراً لكل لحظة جميلة،
+        ولكل ابتسامة كنت سبب فيها.
+    </p>
+
+    <p>
+        With Love 🌹
+    </p>
+</div>
+
+</body>
+</html>
